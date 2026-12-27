@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iqror Academy — Andijondagi IT va MED yo‘nalishli to‘liq kunlik maktab</title>
+<meta name="claude:search" content="Iqror Academy maktabi uchun yangi sayt dizayni taklifi, namoyish nusxa. Bir sahifali landing: yo‘nalishlar, sharoitlar, ustozlar karuseli, natijalar, narxlar, savol-javob va ariza formasi. Yashil va oltin ranglarda, logo shakllari bilan. School website redesign mockup, landing page.">
+<meta name="description" content="Iqror Academy — Andijondagi xususiy maktab. 1–11-sinflar, IT va MED yo‘nalishlari, o‘zbek va rus sinflari, 8 soatlik to‘liq kun, avtobus va ovqatlanish. Qabul ochiq.">
+<meta name="theme-color" content="#0E3B33">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Iqror Academy — IT va MED yo‘nalishli to‘liq kunlik maktab">
+<meta property="og:description" content="1–11-sinflar, o‘zbek va rus sinflari, avtobus va ovqatlanish. Andijon, Boburshox ko‘chasi 86.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;600;700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"School","name":"Iqror Academy","address":{"@type":"PostalAddress","streetAddress":"Boburshox ko‘chasi, 86","addressLocality":"Andijon","addressCountry":"UZ"},"telephone":"+998974113010","openingHours":"Mo-Sa 08:00-17:00"}
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 458.82 522.7">
+    <rect width="458.82" height="115.76" fill="var(--logo-a,#1F9982)"/>
+    <polygon points="118.69,411.72 0,288.91 0,175.52 458.82,175.52 458.82,289.07 341.08,410.90 230.28,296.26" fill="var(--logo-b,#F6C05E)"/>
+    <polygon points="159.91,451.95 230.65,381.21 301.40,451.95 230.65,522.70" fill="var(--logo-a,#1F9982)"/>
+  </symbol>
+  <symbol id="arrow" viewBox="0 0 20 20"><path d="M5 10h10M11 6l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="play" viewBox="0 0 20 20"><path d="M7 4.5v11l9-5.5z" fill="currentColor"/></symbol>
+  <symbol id="phone" viewBox="0 0 20 20"><path d="M4 3h3l1.5 4-2 1.2a10 10 0 0 0 5.300 5.300l1.200-2 4 1.500v3a1.500 1.500 0 0 1-1.600 1.500A14 14 0 0 1 2.500 4.600 1.500 1.500 0 0 1 4 3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="tg" viewBox="0 0 20 20"><path d="M17.500 3.500 2.500 9.300l4.300 1.500 1.700 5 2.600-3.200 3.900 2.900z M6.800 10.800l7.200-4.600-5.500 5.600" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linejoin="round"/></symbol>
+</svg>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Iqror Academy — bosh sahifa">
+    <svg class="brand-mark"><use href="#logo"/></svg>
+    <span><b>Iqror</b><small>Academy</small></span>
+  </a>
+  <nav class="nav-links" aria-label="Asosiy menyu">
+    <a href="#yonalishlar">Yo‘nalishlar</a>
+    <a href="#sharoit">Sharoitlar</a>
+    <a href="#jamoa">Ustozlar</a>
+    <a href="#natijalar">Natijalar</a>
+    <a href="#narxlar">Narxlar</a>
+    <a href="#savollar">Savollar</a>
+  </nav>
+  <div class="nav-side">
+    <a class="nav-login" href="https://iqroacademy.uz/">Kabinet</a>
+    <a class="btn btn-gold btn-sm" href="#ariza">Ariza qoldirish <i><svg><use href="#arrow"/></svg></i></a>
+    <button class="burger" id="burger" aria-label="Menyu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="aurora" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i></div>
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="pill-note"><span class="dot"></span>Qabul ochiq: tayyorlov va 1–11-sinflar</p>
+      <h1>Farzandingiz maktabni kasbga tayyor bitiradi</h1>
+      <p class="lead">Iqror Academy — Andijondagi to‘liq kunlik xususiy maktab. Umumta’lim dasturi ustiga har bir o‘quvchi IT yoki tibbiyot yo‘nalishida chuqur o‘qiydi.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="#ariza">Ariza qoldirish <i><svg><use href="#arrow"/></svg></i></a>
+        <a class="btn btn-glass" href="tel:+998974113010"><svg class="ic"><use href="#phone"/></svg>+998 97 411 30 10</a>
+      </div>
+      <ul class="hero-facts">
+        <li><b>8 soat</b>dars, mustaqil ish va to‘garak bir joyda</li>
+        <li><b>Avtobus</b>uydan maktabga va qaytib uyga</li>
+        <li><b>Ikki til</b>o‘zbek va rus sinflari</li>
+      </ul>
+    </div>
+
+    <div class="hero-art" id="heroArt">
+      <svg class="art" viewBox="-24 -24 506.820 574.700" role="img" aria-label="Iqror Academy o‘quvchilari — maktab logosi shaklidagi suratlar">
+        <defs>
+          <clipPath id="cShield"><polygon points="118.69,411.72 0,288.91 0,175.52 458.82,175.52 458.82,289.07 341.08,410.90 230.28,296.26"/></clipPath>
+          <clipPath id="cDiamond"><polygon points="159.91,451.95 230.65,381.21 301.40,451.95 230.65,522.70"/></clipPath>
+          <linearGradient id="gBar" x1="0" x2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4F1EC"/></linearGradient>
+        </defs>
+        <polygon class="piece p-outline" points="118.69,411.72 0,288.91 0,175.52 458.82,175.52 458.82,289.07 341.08,410.90 230.28,296.26" fill="none" stroke="#F6C05E" stroke-width="2.500" transform="translate(16 16)"/>
+        <g class="piece p-bar">
+          <rect width="458.82" height="115.76" fill="url(#gBar)"/>
+          <text x="28" y="52" class="art-t1">440 o‘quvchi</text>
+          <text x="28" y="86" class="art-t2">tayyorlovdan 11-sinfgacha</text>
+          <text x="430" y="52" class="art-t1" text-anchor="end">40 ustoz</text>
+          <text x="430" y="86" class="art-t2" text-anchor="end">har bir fan bo‘yicha</text>
+        </g>
+        <g class="piece p-shield" clip-path="url(#cShield)">
+          <rect x="0" y="175" width="459" height="237" fill="#F6C05E"/>
+          <image href="img/safar-2.jpg" x="-10" y="110" width="480" height="360" preserveAspectRatio="xMidYMid slice"/>
+        </g>
+        <g class="piece p-diamond" clip-path="url(#cDiamond)">
+          <rect x="159" y="381" width="143" height="142" fill="#1F9982"/>
+          <image href="img/sport.jpg" x="150" y="335" width="162" height="216" preserveAspectRatio="xMidYMid slice"/>
+        </g>
+      </svg>
+      <div class="chip chip-a"><svg><use href="#logo"/></svg><span><b>IT yo‘nalishi</b>5–11-sinflar</span></div>
+      <div class="chip chip-b"><svg><use href="#logo"/></svg><span><b>MED yo‘nalishi</b>7–11-sinflar</span></div>
+      <div class="chip chip-c"><span><b>AIMO 2026</b>2 ta bronza medal</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- RAQAMLAR -->
+<section class="stats" aria-label="Maktab raqamlarda">
+  <div class="wrap stats-grid">
+    <div><b data-count="440">440</b><span>o‘quvchi</span></div>
+    <div><b data-count="40">40</b><span>o‘qituvchi</span></div>
+    <div><b data-count="14">14</b><span>xalqaro yutuq</span></div>
+    <div><b data-count="8">8</b><span>soatlik o‘quv kuni</span></div>
+  </div>
+</section>
+
+<!-- YO'NALISHLAR -->
+<section class="sec" id="yonalishlar">
+  <div class="wrap">
+    <div class="head">
+      <h2>Bitta maktab, ikki aniq yo‘l</h2>
+      <p>Umumta’lim fanlari hammaga bir xil. Farqi shundaki, o‘quvchi o‘zi tanlagan sohada qo‘shimcha soatlar oladi va maktabni shu sohadagi tayyorgarlik bilan bitiradi.</p>
+    </div>
+    <div class="tracks">
+      <article class="track track-it" data-reveal>
+        <svg class="track-shape" aria-hidden="true"><use href="#logo"/></svg>
+        <p class="track-years">5–11-sinflar</p>
+        <h3>IT yo‘nalishi</h3>
+        <p>Dasturlash, robototexnika va chuqurlashtirilgan matematika. Darslar amaliy loyiha ustida o‘tadi, bitiruvchi o‘z portfoliosi bilan chiqadi.</p>
+        <ul class="tags"><li>Frontend</li><li>Python</li><li>Robototexnika</li><li>Chuqur matematika</li></ul>
+        <a class="link" href="#ariza">IT yo‘nalishiga ariza <svg><use href="#arrow"/></svg></a>
+      </article>
+      <article class="track track-med" data-reveal>
+        <svg class="track-shape" aria-hidden="true"><use href="#logo"/></svg>
+        <p class="track-years">7–11-sinflar</p>
+        <h3>MED yo‘nalishi</h3>
+        <p>Biologiya, kimyo va anatomiya kuchaytirilgan dasturda o‘qitiladi. Maqsad — tibbiyot oliygohlariga kirish imtihonlariga tayyor bo‘lish.</p>
+        <ul class="tags"><li>Biologiya</li><li>Kimyo</li><li>Anatomiya</li><li>DTM tayyorlov</li></ul>
+        <a class="link" href="#ariza">MED yo‘nalishiga ariza <svg><use href="#arrow"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SHAROITLAR -->
+<section class="sec sec-mint" id="sharoit">
+  <div class="wrap">
+    <div class="head">
+      <h2>Ertalab olib ketamiz, kechqurun uyga yetkazamiz</h2>
+      <p>Bola kun bo‘yi maktabda: o‘qiydi, ovqatlanadi, to‘garakka boradi. Uyga dars qilib bo‘lgan holda qaytadi.</p>
+    </div>
+    <div class="bento">
+      <article class="b b-day" data-reveal>
+        <h3>8 soatlik o‘quv kuni</h3>
+        <p>Dars, mustaqil ish va to‘garaklar bitta jadvalda.</p>
+        <ol class="day">
+          <li>Dars</li><li>Tushlik</li><li>Mustaqil ish</li><li>To‘garak</li><li>Uyga</li>
+        </ol>
+      </article>
+      <article class="b b-photo" data-reveal>
+        <img src="img/sport.jpg" alt="Iqror o‘quvchilari sport klubida" loading="lazy" width="1920" height="2560">
+        <div><h3>To‘garaklar</h3><p>Sport, san’at, til va fan to‘garaklari.</p></div>
+      </article>
+      <article class="b b-bus" data-reveal>
+        <h3>Maktab avtobuslari</h3>
+        <p>Maktabning o‘z avtobuslari bolani uyidan olib keladi va darsdan so‘ng qaytaradi.</p>
+      </article>
+      <article class="b b-food" data-reveal>
+        <h3>Ovqatlanish</h3>
+        <dl>
+          <dt>Boshlang‘ich sinflar</dt><dd>nonushta, 2 xil taomli tushlik, kechki tamaddi</dd>
+          <dt>Yuqori sinflar</dt><dd>tushlik va kechki tamaddi</dd>
+        </dl>
+      </article>
+      <article class="b" data-reveal>
+        <h3>O‘zbek va rus sinflari</h3>
+        <p>Sinf tili ota-ona va bola bilan suhbatdan keyin tanlanadi.</p>
+      </article>
+      <article class="b" data-reveal>
+        <h3>Tayyorlov bo‘limi</h3>
+        <p>Maktabgacha yoshdagi bolalarni 1-sinfga tayyorlaydi.</p>
+      </article>
+      <article class="b b-uni" data-reveal>
+        <h3>9–11-sinf: oliygohga tayyorlov</h3>
+        <p>Yuqori sinf o‘quvchisi tanlagan yo‘nalishi bo‘yicha alohida, chuqurlashtirilgan dasturda o‘qiydi.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- USTOZLAR -->
+<section class="sec sec-team" id="jamoa">
+  <div class="wrap">
+    <div class="head head-center">
+      <h2>Farzandingizga dars beradigan ustozlar</h2>
+      <p>Maktabda 40 nafar o‘qituvchi ishlaydi. Ayrimlari bilan shu yerda tanishing.</p>
+    </div>
+  </div>
+  <div class="arc" id="arc" aria-roledescription="karusel">
+    <div class="arc-ring" aria-hidden="true"></div>
+    <div class="arc-stage" id="arcStage"></div>
+  </div>
+  <div class="arc-info">
+    <button class="arc-btn" id="arcPrev" aria-label="Oldingi ustoz"><svg style="transform:scaleX(-1)"><use href="#arrow"/></svg></button>
+    <div class="arc-text" aria-live="polite">
+      <b id="arcName"></b>
+      <span id="arcMeta"></span>
+    </div>
+    <button class="arc-btn" id="arcNext" aria-label="Keyingi ustoz"><svg><use href="#arrow"/></svg></button>
+  </div>
+  <div class="wrap">
+    <ul class="subjects" aria-label="Maktabda o‘qitiladigan fanlar">
+      <li>Matematika</li><li>Ingliz tili</li><li>Rus tili</li><li>Ona tili</li><li>Koreys tili</li><li>Dasturlash</li><li>Fizika</li><li>Kimyo</li><li>Biologiya</li><li>Tarix</li><li>Boshlang‘ich ta’lim</li><li>Jismoniy tarbiya</li><li>Gimnastika va xoreografiya</li><li>Tarbiya</li>
+    </ul>
+  </div>
+</section>
+
+<!-- NATIJALAR -->
+<section class="sec sec-dark" id="natijalar">
+  <div class="aurora" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i></div>
+  <svg class="dark-ghost" aria-hidden="true"><use href="#logo"/></svg>
+  <div class="wrap">
+    <div class="head">
+      <h2>Yildan yilga natijalar</h2>
+      <p>Olimpiadalar, xalqaro musobaqalar va bitiruvchilarning o‘qishga kirishi.</p>
+    </div>
+    <div class="results">
+      <ol class="timeline" id="timeline">
+        <li><time>2022</time><p>Respublika informatika olimpiadasida 2 ta medal</p></li>
+        <li><time>2023</time><p>«Yilning eng yaxshi xususiy maktabi» nominatsiyasi g‘olibi</p></li>
+        <li><time>2024</time><p>18 nafar bitiruvchi davlat granti asosida oliygohga kirdi</p></li>
+        <li><time>2025</time><p>Bitiruvchilarning IELTS o‘rtacha natijasi — 7.0</p></li>
+        <li><time>2026</time><p>Xalqaro robototexnika musobaqasida jamoaviy 1-o‘rin</p></li>
+      </ol>
+      <div class="medals">
+        <figure class="medal-photo" data-reveal>
+          <img src="img/aimo.jpg" alt="Iqror o‘quvchilari Xanoydagi AIMO 2026 olimpiadasida" loading="lazy" width="868" height="459">
+          <figcaption>Xanoy, AIMO 2026 xalqaro matematika olimpiadasi finali: jamoa 2 ta bronza medal bilan qaytdi.</figcaption>
+        </figure>
+        <ul class="medal-list">
+          <li data-reveal><b>Oltin</b>Respublika informatika olimpiadasi<i>2026</i></li>
+          <li data-reveal><b>Kumush</b>Biologiya fan olimpiadasi<i>2025</i></li>
+          <li data-reveal><b>1-o‘rin</b>Xalqaro robototexnika musobaqasi<i>2025</i></li>
+          <li data-reveal><b>8.0</b>IELTS natijasi<i>2026</i></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAKTAB HAYOTI -->
+<section class="sec" id="hayot">
+  <div class="wrap">
+    <div class="head">
+      <h2>Darsdan tashqari hayot</h2>
+      <p>Safarlar, sport va maktab haqidagi videolar.</p>
+    </div>
+    <div class="life">
+      <a class="life-item life-video life-wide" href="https://www.youtube.com/watch?v=QOFgZp5KDLk" target="_blank" rel="noopener" data-reveal>
+        <img src="img/video-maktab.jpg" alt="" loading="lazy" width="1280" height="720">
+        <span class="playbtn"><svg><use href="#play"/></svg></span>
+        <span class="cap">Video: Iqror — maktab haqida</span>
+      </a>
+      <figure class="life-item" data-reveal>
+        <img src="img/safar-1.jpg" alt="O‘quvchilar Toshkentdagi muzeyda" loading="lazy" width="1280" height="960">
+        <figcaption class="cap">Ilg‘or o‘quvchilar Toshkent safarida</figcaption>
+      </figure>
+      <figure class="life-item" data-reveal>
+        <img src="img/safar-2.jpg" alt="O‘quvchilar Toshkentdagi masjid oldida" loading="lazy" width="1280" height="960">
+        <figcaption class="cap">Toshkent safari</figcaption>
+      </figure>
+      <figure class="life-item life-tall" data-reveal>
+        <img src="img/sport.jpg" alt="Kichik sinf o‘quvchilari sport klubida" loading="lazy" width="1920" height="2560">
+        <figcaption class="cap">«Bahodirlar» sport klubida</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- FIKRLAR -->
+<section class="sec sec-mint" id="fikrlar">
+  <div class="wrap">
+    <div class="head">
+      <h2>Ota-onalar nima deydi</h2>
+    </div>
+    <div class="voices">
+      <a class="voice-video" href="https://www.youtube.com/watch?v=YoJiPvl0Rm0" target="_blank" rel="noopener" data-reveal>
+        <img src="img/video-suhbat.jpg" alt="" loading="lazy" width="1280" height="720">
+        <span class="playbtn"><svg><use href="#play"/></svg></span>
+        <span class="cap">Video: direktor ota-ona bilan suhbatda</span>
+      </a>
+      <div class="quotes">
+        <blockquote data-reveal><p>Farzandim natijalarini kabinet orqali kuzatib boraman. O‘qituvchilar e’tiborli, bola maktabga qiziqib boradi.</p><footer>11-sinf o‘quvchisining onasi</footer></blockquote>
+        <blockquote data-reveal><p>IT yo‘nalishi juda kuchli — qizim dasturlashni sevib qoldi. Ovqatlanish va avtobus xizmati ham a’lo.</p><footer>9-sinf o‘quvchisining onasi</footer></blockquote>
+        <blockquote data-reveal><p>Davomat va baholarni telefondan ko‘rib turaman. Uy vazifalari ham kabinetda.</p><footer>10-sinf o‘quvchisining otasi</footer></blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QABUL + NARXLAR -->
+<section class="sec" id="narxlar">
+  <div class="wrap">
+    <div class="head">
+      <h2>Qabul to‘rt qadamda</h2>
+      <p>1–4-sinflarga qabul suhbat asosida. 5–11-sinflarga ingliz tili, ona tili, matematika va biologiyadan imtihon bor.</p>
+    </div>
+    <ol class="steps">
+      <li data-reveal><h3>Ariza</h3><p>Saytda yoki telefon orqali qisqa ariza qoldirasiz.</p></li>
+      <li data-reveal><h3>Suhbat va test</h3><p>Bola bilan tanishuv suhbati va bilim darajasini aniqlovchi test.</p></li>
+      <li data-reveal><h3>Sinf taklifi</h3><p>Natijaga qarab mos sinf va yo‘nalish taklif qilinadi.</p></li>
+      <li data-reveal><h3>Shartnoma</h3><p>Shartnoma imzolanadi va bola o‘qishni boshlaydi.</p></li>
+    </ol>
+
+    <div class="prices">
+      <article class="price" data-reveal>
+        <h3>Maktabga tayyorlov</h3>
+        <p class="sum"><b>1 900 000</b> so‘m / oy</p>
+        <ul><li>To‘liq kunlik o‘qish</li><li>Nonushta, tushlik va kechki tamaddi</li><li>Asosiy to‘garaklar</li></ul>
+        <a class="btn btn-line" href="#ariza" data-plan="Tayyorlov">Ariza qoldirish <i><svg><use href="#arrow"/></svg></i></a>
+      </article>
+      <article class="price price-main" data-reveal>
+        <svg class="price-shape" aria-hidden="true"><use href="#logo"/></svg>
+        <h3>1–11-sinflar</h3>
+        <p class="sum"><b>2 900 000</b> so‘m / oy</p>
+        <ul><li>To‘liq kunlik o‘qish</li><li>IT yoki MED yo‘nalishi</li><li>Ovqatlanish va avtobus</li><li>Barcha fan to‘garaklari</li></ul>
+        <a class="btn btn-gold" href="#ariza">Ariza qoldirish <i><svg><use href="#arrow"/></svg></i></a>
+      </article>
+      <aside class="price-notes" data-reveal>
+        <h3>To‘lov</h3>
+        <p>Oylik yoki choraklik to‘lash mumkin. To‘lov har oyning 10-sanasigacha qilinadi.</p>
+        <h3>Kerakli hujjatlar</h3>
+        <ul class="docs">
+          <li>Tug‘ilganlik guvohnomasi nusxasi</li>
+          <li>Ota-ona pasporti nusxasi</li>
+          <li>3×4 rasm, 4 dona</li>
+          <li>Tibbiy karta (086/U yoki 026/U)</li>
+          <li>Oldingi maktabdan ma’lumotnoma</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- SAVOLLAR -->
+<section class="sec sec-faq" id="savollar">
+  <div class="wrap faq-grid">
+    <div class="head">
+      <h2>Ko‘p so‘raladigan savollar</h2>
+      <p>Javob topilmasa, qo‘ng‘iroq qiling: <a href="tel:+998974113010">+998 97 411 30 10</a></p>
+    </div>
+    <div class="faq" id="faq">
+      <div class="q"><button aria-expanded="false">Qabul imtihon orqalimi?<i></i></button><div class="a"><p>1–4-sinflarga qabul suhbat asosida. 5–11-sinf o‘quvchilari ingliz tili, ona (rus) tili, matematika va biologiyadan imtihon topshiradi.</p></div></div>
+      <div class="q"><button aria-expanded="false">Bola testdan o‘ta olmasa-chi?<i></i></button><div class="a"><p>Test tanlov emas, bilim darajasini aniqlash uchun. Natijaga qarab mos dastur taklif etiladi.</p></div></div>
+      <div class="q"><button aria-expanded="false">O‘qish qaysi tilda?<i></i></button><div class="a"><p>O‘zbek va rus tillarida. Ota-ona va o‘quvchi bilan suhbatdan keyin o‘zbek yoki rus sinfi taklif qilinadi.</p></div></div>
+      <div class="q"><button aria-expanded="false">To‘lovni bo‘lib to‘lash mumkinmi?<i></i></button><div class="a"><p>Ha, oylik va choraklik to‘lov bor. To‘lov oyning 10-sanasigacha qilinadi.</p></div></div>
+      <div class="q"><button aria-expanded="false">Avtobus xizmati bormi?<i></i></button><div class="a"><p>Ha. Maktab avtobuslari bolani uyidan olib keladi va darsdan so‘ng qaytaradi.</p></div></div>
+      <div class="q"><button aria-expanded="false">Maktab qayerda joylashgan?<i></i></button><div class="a"><p>Andijon, Boburshox ko‘chasi, 86-uy. Mo‘ljal: 80-metr ko‘chaning boshi, Yoshlar texnoparki, «Mukammal» avtoservis, «Ro‘zg‘or» market.</p></div></div>
+      <div class="q"><button aria-expanded="false">Maktabning bog‘chasi ham bormi?<i></i></button><div class="a"><p>Ha, 1–6 yoshli bolalar qabul qilinadi. Bog‘cha bo‘yicha: <a href="tel:+998878014050">+998 87 801 40 50</a> yoki Telegramda <a href="https://t.me/nebula_montessori" target="_blank" rel="noopener">@nebula_montessori</a>.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ARIZA -->
+<section class="apply" id="ariza">
+  <div class="aurora" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i></div>
+  <div class="wrap apply-grid">
+    <div class="apply-copy">
+      <h2>Maktabni kelib ko‘ring</h2>
+      <p>Ariza qoldiring — administrator bir ish kuni ichida qo‘ng‘iroq qilib, suhbat vaqtini kelishadi.</p>
+      <dl class="contacts">
+        <div><dt>Manzil</dt><dd>Andijon, Boburshox ko‘chasi, 86</dd></div>
+        <div><dt>Telefon</dt><dd><a href="tel:+998974113010">+998 97 411 30 10</a></dd></div>
+        <div><dt>Telegram</dt><dd><a href="https://t.me/IQRO_ADMIN1" target="_blank" rel="noopener">@IQRO_ADMIN1</a></dd></div>
+        <div><dt>Ish vaqti</dt><dd>Dushanba–shanba, 8:00–17:00</dd></div>
+      </dl>
+    </div>
+    <form class="form" id="form" novalidate>
+      <div class="form-body">
+        <label>Ism-familiyangiz
+          <input id="f-name" name="name" autocomplete="name" placeholder="Masalan: Dilnoza Karimova" required>
+        </label>
+        <label>Telefon raqamingiz
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" value="+998 " required>
+          <small class="err" id="phoneErr" hidden>Raqamni to‘liq yozing: +998 va yana 9 ta raqam.</small>
+        </label>
+        <div class="row">
+          <label>Farzandingiz sinfi
+            <select id="f-grade" name="grade" required>
+              <option value="">Tanlang</option><option>Tayyorlov</option><option>1-sinf</option><option>2-sinf</option><option>3-sinf</option><option>4-sinf</option><option>5-sinf</option><option>6-sinf</option><option>7-sinf</option><option>8-sinf</option><option>9-sinf</option><option>10-sinf</option><option>11-sinf</option>
+            </select>
+          </label>
+          <fieldset>
+            <legend>Sinf tili</legend>
+            <label class="seg"><input id="f-uz" type="radio" name="lang" value="uz" checked><span>O‘zbek</span></label>
+            <label class="seg"><input id="f-ru" type="radio" name="lang" value="ru"><span>Rus</span></label>
+          </fieldset>
+        </div>
+        <button class="btn btn-gold btn-full" type="submit">Ariza qoldirish <i><svg><use href="#arrow"/></svg></i></button>
+        <p class="demo-note">Namoyish nusxa: ariza hech qayerga yuborilmaydi.</p>
+      </div>
+      <div class="form-done" id="formDone" hidden>
+        <svg class="done-mark"><use href="#logo"/></svg>
+        <h3>Ariza qabul qilindi</h3>
+        <p>Administrator bir ish kuni ichida <b id="donePhone"></b> raqamiga qo‘ng‘iroq qiladi.</p>
+        <p class="demo-note">Bu namoyish: ma’lumot saqlanmadi va yuborilmadi.</p>
+      </div>
+    </form>
+  </div>
+  <footer class="wrap foot">
+    <a class="brand" href="#top"><svg class="brand-mark"><use href="#logo"/></svg><span><b>Iqror</b><small>Academy</small></span></a>
+    <p>© 2026 Iqror Academy. Andijon.</p>
+  </footer>
+</section>
+
+</main>
+
+<div class="dock" aria-label="Tezkor aloqa">
+  <a href="tel:+998974113010"><svg><use href="#phone"/></svg>Qo‘ng‘iroq</a>
+  <a href="https://t.me/IQRO_ADMIN1" target="_blank" rel="noopener"><svg><use href="#tg"/></svg>Telegram</a>
+  <a class="dock-main" href="#ariza">Ariza qoldirish</a>
+</div>
+
+<p class="demo-tag">Dizayn taklifi — namoyish nusxa. Rasmiy sayt: iqroacademy.uz</p>
+
+<script src="app.js" defer></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
